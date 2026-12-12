@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE LAST SIGNAL — Development Dashboard</title>
+  <meta name="description" content="Live development progress of THE LAST SIGNAL, a psychological horror experience on Roblox. Release 1 (Prologue + Chapters 1–3): 17 March 2027.">
+  <meta name="theme-color" content="#06070a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="THE LAST SIGNAL — Development Dashboard">
+  <meta property="og:description" content="Something is still out there. Follow the real development progress, updated automatically from the project.">
+  <meta property="og:image" content="assets/img/hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=290ecc2">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+  <div class="intro" aria-hidden="true">
+    <div>
+      <div class="intro__logo">THE LAST SIGNAL</div>
+      <div class="intro__line"></div>
+      <div class="intro__sub" data-i18n="introSub">Development dashboard</div>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="shell nav__in">
+      <a class="nav__brand" href="#top"><img src="assets/favicon.svg" alt="" width="24" height="24">The Last <em>Signal</em></a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#chapters" data-i18n="navChapters">Chapters</a></li>
+        <li><a href="#systems" data-i18n="navSystems">Systems</a></li>
+        <li><a href="#report" data-i18n="navReport">Report</a></li>
+        <li><a href="#changes" data-i18n="navChanges">What changed</a></li>
+        <li><a href="#quality" data-i18n="navQuality">Quality</a></li>
+        <li><a href="#roadmap" class="nav__hl" data-i18n="navRoadmap">Roadmap</a></li>
+      </ul>
+      <div class="nav__right">
+        <span class="nav__upd" id="navUpdated">—</span>
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+        <button class="nav__menu" id="menuBtn" aria-expanded="false" aria-controls="navLinks" data-i18n-aria="menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="top" id="top">
+    <div class="stage" role="img" data-i18n-aria="heroImg"></div>
+    <div class="shell hero">
+      <div class="hero__l">
+        <div class="chips">
+          <a class="chip" id="ghLink" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg><span data-i18n="heroGithub">GitHub</span><span class="chip__star" aria-hidden="true">★</span></a>
+          <a class="chip" href="#changes"><span class="chip__ico">▤</span><span data-i18n="heroLog">Development log</span></a>
+          <a class="chip chip--accent" href="#roadmap"><span class="chip__ico">◎</span><span data-i18n="heroRoad">Roadmap</span></a>
+        </div>
+        <h1 class="mega"><span data-i18n="heroQ">Is The Last Signal ready yet?</span> <em id="heroWord" data-i18n="heroWord">Getting there.</em></h1>
+        <p class="lede"><span data-i18n="heroLede">Every system of THE LAST SIGNAL, a psychological horror experience, scored on one scale from planned to verified in Roblox Studio.</span> <i data-i18n="heroQuote">“Something is still out there.”</i></p>
+      </div>
+      <div class="hero__r">
+        <div class="card cd">
+          <p class="card__label"><span class="dot"></span><span data-i18n="cdLabel">Release 1 · countdown</span></p>
+          <div class="countdown" id="countdown" role="timer" aria-live="off">
+            <div><b data-cd="d">--</b><span data-i18n="days">Days</span></div><i>:</i>
+            <div><b data-cd="h">--</b><span data-i18n="hours">Hours</span></div><i>:</i>
+            <div><b data-cd="m">--</b><span data-i18n="minutes">Minutes</span></div><i>:</i>
+            <div><b data-cd="s">--</b><span data-i18n="seconds">Seconds</span></div>
+          </div>
+          <p class="cd__txt" data-i18n="cdText">Until the Prologue and Chapters 1–3 go public on Roblox.</p>
+          <p class="cd__sub"><span data-i18n="target">Target release</span>: <b id="releaseDate">17 March 2027</b> · GMT+3</p>
+        </div>
+        <div class="card pin">
+          <p class="card__label"><span class="star">★</span><span data-i18n="pinLabel">Pinned · latest change</span></p>
+          <div class="pin__msg">
+            <img src="assets/favicon.svg" alt="" width="36" height="36">
+            <div><p class="pin__who">The Last Signal <span class="badge">DEV</span><time id="pinTime"></time></p><p id="pinText">—</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="shell"><div class="op" id="op"><div class="skeleton"></div></div></div>
+    <div class="shell"><div class="wc" id="wcStrip"></div></div>
+  </section>
+
+  <main id="main">
+    <section id="progress">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="progressEyebrow">01 — Overall</span>
+            <h2 data-i18n="progressTitle">Overall development progress</h2>
+          </div>
+          <p data-i18n="progressLead">Weighted by area and by real status. Code alone is not “done”: only features tested in Roblox Studio count fully.</p>
+        </div>
+        <div id="overall" class="glass reveal"><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <section id="chapters">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="chaptersEyebrow">02 — Chapters</span>
+            <h2 data-i18n="chaptersTitle">Chapter progress</h2>
+          </div>
+          <p data-i18n="chaptersLead">Select a chapter to see gameplay, environment, lighting, audio, story and testing in detail.</p>
+        </div>
+        <div class="chapters" id="chapterGrid"><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <section id="systems">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="systemsEyebrow">03 — Systems</span>
+            <h2 data-i18n="systemsTitle">Development categories</h2>
+          </div>
+          <p data-i18n="systemsLead">Fourteen tracked areas. Open one to see what is finished, what is waiting and how it was tested.</p>
+        </div>
+        <div class="cats" id="cats"><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <section id="report">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="reportEyebrow">04 — Report</span>
+            <h2 data-i18n="reportTitle">Detailed development report</h2>
+          </div>
+          <p data-i18n="reportLead">The honest state of the project, in plain language.</p>
+        </div>
+        <div class="tabs reveal" role="tablist" id="reportTabs" aria-label="Report"></div>
+        <div id="reportPanels" class="reveal"></div>
+      </div>
+    </section>
+
+    <section id="changes">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="changesEyebrow">05 — Live feed</span>
+            <h2 data-i18n="changesTitle">What changed</h2>
+          </div>
+          <p data-i18n="changesLead">Read automatically from the project's commit history. New commits are marked “awaiting review” until their effect on progress has been checked by hand.</p>
+        </div>
+        <div class="commits" id="commits"><div class="skeleton"></div></div>
+        <div class="center"><button class="btn" id="moreCommits" type="button" data-i18n="viewAll">View all</button></div>
+      </div>
+    </section>
+
+    <section id="quality">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="qualityEyebrow">06 — Quality</span>
+            <h2 data-i18n="qualityTitle">Quality &amp; testing</h2>
+          </div>
+          <p data-i18n="qualityLead">Nothing untested is shown as passed. Select a number to see the details.</p>
+        </div>
+        <div class="qa reveal" id="qa"><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <section id="roadmap">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="roadmapEyebrow">07 — Roadmap</span>
+            <h2 data-i18n="roadmapTitle">Roadmap</h2>
+          </div>
+          <p data-i18n="roadmapLead">Dates come from the project plan. If a date cannot hold, the date moves — quality does not drop.</p>
+        </div>
+        <div class="road" id="road"><div class="skeleton"></div></div>
+      </div>
+    </section>
+
+    <section id="method">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" data-i18n="methodEyebrow">08 — Method</span>
+            <h2 data-i18n="methodTitle">How progress is calculated</h2>
+          </div>
+        </div>
+        <div class="method glass reveal" id="methodBox"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© THE LAST SIGNAL</span>
+      <span id="footGen"></span>
+    </div>
+  </footer>
+
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__scrim" data-close></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" tabindex="-1">
+      <button class="drawer__close" type="button" data-close data-i18n-aria="close">×</button>
+      <div id="drawerBody"></div>
+    </div>
+  </div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#3d8bff"/></linearGradient>
+      <linearGradient id="actGrad" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    </defs>
+  </svg>
+
+  <script src="js/i18n.js?v=290ecc2"></script>
+  <script src="js/app.js?v=290ecc2"></script>
+</body>
+</html>
